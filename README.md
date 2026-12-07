@@ -18,7 +18,7 @@ Cyber Polymath · Offensive / Defensive Security · OSINT & Threat Research
 &nbsp;
 <a href="https://github.com/chsxthwik" title="GitHub"><img src="https://raw.githubusercontent.com/chsxthwik/chsxthwik/main/assets/badge-github.svg" height="28" alt="GitHub: @chsxthwik"/></a>
 &nbsp;
-<a href="mailto:sathwik832@gmail.com" title="Email"><img src="https://raw.githubusercontent.com/chsxthwik/chsxthwik/main/assets/badge-email.svg" height="28" alt="Email: sathwik832@gmail.com"/></a>
+<a href="mailto:spoofymaximus@gmail.com" title="Email"><img src="https://raw.githubusercontent.com/chsxthwik/chsxthwik/main/assets/badge-email.svg" height="28" alt="Email: spoofymaximus@gmail.com"/></a>
 
 <img src="https://raw.githubusercontent.com/chsxthwik/chsxthwik/main/assets/live.svg" alt="online"/>
 
