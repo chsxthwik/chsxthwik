@@ -23,15 +23,3 @@ Cyber polymath working in offensive and defensive security, OSINT and threat res
 <img src="https://raw.githubusercontent.com/chsxthwik/chsxthwik/main/assets/live.svg" alt="online"/>
 
 </div>
-
-## Projects
-
-| Project | What it does |
-|---|---|
-| [ORBIX](https://github.com/chsxthwik/ORBIX) | A native coding agent for Windows that works with the plans, API keys and local models you already have. Coming soon. |
-| [TERATRON](https://github.com/chsxthwik/TERATRON) | A native home for terminals and coding agents on Windows and Linux. Shows which agent needs you. |
-| [SUBDOX](https://github.com/chsxthwik/SUBDOX) | Watches your domains for subdomain takeovers from GitHub Actions and alerts on Telegram. |
-| [MCP-FSCK](https://github.com/chsxthwik/MCP-FSCK) | Grades MCP server configs from A to F for leaked secrets, risky arguments and tool poisoning. |
-| [HUNTER-XSS](https://github.com/chsxthwik/HUNTER-XSS) | XSS payload list, testing checklist and a Bash workflow for reflected XSS. |
-| [OPENCODE-GO-CHAT](https://github.com/chsxthwik/OPENCODE-GO-CHAT) | Android client for OpenCode Go with streaming, agent mode and an encrypted API key. |
-| [XINSTA](https://github.com/chsxthwik/XINSTA-EXTENSION) | Browser extension that scrolls X like Instagram Reels, one post per screen. |
