@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>QUANTUM</title>
-  <meta name="description" content="QUANTUM. Security, OSINT, threat research. India.">
+  <meta name="description" content="QUANTUM works in security, OSINT and threat research.">
   <link rel="canonical" href="https://chsxthwik.github.io/chsxthwik/">
   <link rel="alternate" href="https://sxthwik.xyz/" title="Primary site">
   <meta name="theme-color" content="#07080a">
   <meta property="og:title" content="QUANTUM">
-  <meta property="og:description" content="QUANTUM. Security, OSINT, threat research.">
+  <meta property="og:description" content="QUANTUM works in security, OSINT and threat research.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://chsxthwik.github.io/chsxthwik/">
   <style>
@@ -53,12 +53,8 @@
       font-weight: 700;
     }
     .lede { max-width: 58ch; color: var(--mute); margin-bottom: 40px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
-    .cell { background: var(--bg); padding: 16px 18px; }
-    .k { display: block; color: var(--acc); font-size: 10px; letter-spacing: .18em; margin-bottom: 6px; }
-    .v { color: var(--ink); }
     section { margin-top: 48px; }
-    h2 { font-size: 11px; letter-spacing: .22em; color: var(--acc); margin-bottom: 16px; }
+    h2 { font-size: 15px; color: var(--acc); margin-bottom: 16px; }
     .ship { display: grid; gap: 12px; }
     .card {
       border: 1px solid var(--line);
@@ -68,7 +64,7 @@
       display: block;
     }
     .card:hover { border-color: var(--acc); }
-    .card small { color: var(--mute); font-size: 11px; letter-spacing: .12em; }
+    .card small { color: var(--mute); font-size: 12px; }
     .card h3 { font-size: 20px; margin: 6px 0 8px; letter-spacing: -.02em; }
     .card p { color: var(--mute); font-size: 13px; }
     footer {
@@ -105,35 +101,43 @@
     <h1>QUANTUM</h1>
     <p class="lede">I stay until the claim is true or finished.</p>
 
-    <div class="grid">
-      <div class="cell"><span class="k">NAME</span><span class="v">QUANTUM</span></div>
-      <div class="cell"><span class="k">HANDLE</span><span class="v">chsxthwik</span></div>
-      <div class="cell"><span class="k">FOCUS</span><span class="v">Security · OSINT · Threat research</span></div>
-      <div class="cell"><span class="k">OPEN</span><span class="v">Research · Collab · Work</span></div>
-    </div>
-
     <section>
-      <h2>SHIPPED</h2>
+      <h2>Projects</h2>
       <div class="ship">
+        <a class="card" href="https://github.com/chsxthwik/ORBIX">
+          <small>Rust</small>
+          <h3>ORBIX</h3>
+          <p>A native coding agent for Windows that works with the plans, API keys and local models you already have. Coming soon.</p>
+        </a>
+        <a class="card" href="https://github.com/chsxthwik/TERATRON">
+          <small>Rust</small>
+          <h3>TERATRON</h3>
+          <p>A native home for terminals and coding agents on Windows and Linux. Shows which agent needs you.</p>
+        </a>
         <a class="card" href="https://github.com/chsxthwik/SUBDOX">
-          <small>01 / PYTHON</small>
+          <small>Python</small>
           <h3>SUBDOX</h3>
-          <p>24/7 monitor for subdomain takeover loopholes. Watches a target list and surfaces claimable 404s.</p>
+          <p>Checks your domains for subdomain takeovers every six hours on GitHub Actions and alerts on Telegram.</p>
         </a>
         <a class="card" href="https://github.com/chsxthwik/MCP-FSCK">
-          <small>02 / TYPESCRIPT</small>
+          <small>TypeScript</small>
           <h3>MCP-FSCK</h3>
-          <p>Integrity check for MCP configs. Secrets, injection-prone args, tool poisoning, dangerous capability combos.</p>
-        </a>
-        <a class="card" href="https://github.com/chsxthwik/OPENCODE-GO-CHAT">
-          <small>03 / KOTLIN</small>
-          <h3>OPENCODE-GO-CHAT</h3>
-          <p>Android client for OpenCode Go. Frontier models on mobile.</p>
+          <p>Grades MCP server configs from A to F for leaked secrets, risky arguments and tool poisoning.</p>
         </a>
         <a class="card" href="https://github.com/chsxthwik/HUNTER-XSS">
-          <small>04 / LAB</small>
+          <small>Bash</small>
           <h3>HUNTER-XSS</h3>
-          <p>Payloads, checklist, and Quantum-XSS automation.</p>
+          <p>XSS payload list, testing checklist and a Bash workflow for reflected XSS.</p>
+        </a>
+        <a class="card" href="https://github.com/chsxthwik/OPENCODE-GO-CHAT">
+          <small>Kotlin</small>
+          <h3>OPENCODE-GO-CHAT</h3>
+          <p>Android client for OpenCode Go with streaming, agent mode and an encrypted API key.</p>
+        </a>
+        <a class="card" href="https://github.com/chsxthwik/XINSTA-EXTENSION">
+          <small>JavaScript</small>
+          <h3>XINSTA</h3>
+          <p>Browser extension that scrolls X like Instagram Reels, one post per screen.</p>
         </a>
       </div>
     </section>
