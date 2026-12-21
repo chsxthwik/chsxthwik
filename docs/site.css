@@ -1,0 +1,143 @@
+/* The page of chsxthwik.github.io/chsxthwik, in the colours and type of sxthwik.xyz.
+   Black and bone, or paper and ink in light mode. The only colour is the orange electron from
+   the mark: it rides the rule beside the projects and stops at the one being read. */
+
+@font-face {
+  font-family: "Mona Sans";
+  font-weight: 200 900;
+  font-stretch: 75% 125%;
+  font-display: swap;
+  src: url(fonts/mona-sans-latin.woff2) format("woff2");
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-style: italic;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url(fonts/eb-garamond-latin-wght-italic.woff2) format("woff2");
+}
+
+:root {
+  --ground: #000;
+  --ink: #eceae4;
+  --text: #cfccc4;
+  --ash: #a3a098;
+  --rule: #3b3935;
+  --electron: #ff4d1a;
+  --pad: clamp(22px, 5vw, 96px);
+  color-scheme: dark light;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --ground: #efede7;
+    --ink: #141311;
+    --text: #2b2a27;
+    --ash: #5b5953;
+    --rule: #c0bcb2;
+    --electron: #e8430f;
+  }
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+html {
+  background: var(--ground);
+  color: var(--text);
+  font: 400 16px/1.55 "Mona Sans", "Helvetica Neue", Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+h1, h2, p, ol, ul { margin: 0; padding: 0; }
+ol, ul { list-style: none; }
+a { color: inherit; }
+::selection { background: var(--ink); color: var(--ground); }
+:focus-visible { outline: 2px solid var(--electron); outline-offset: 6px; border-radius: 2px; }
+
+.mark { display: block; width: 64px; height: auto; fill: var(--ink); }
+.mark circle { fill: var(--electron); }
+
+.page { padding-inline: var(--pad); }
+
+.who { container-type: inline-size; padding-block: 40px 56px; }
+h1 {
+  margin: 36px 0 22px;
+  color: var(--ink);
+  /* The name fills its column: 5.9 is its width in ems at this weight and stretch */
+  font-size: calc(100cqw / 5.9);
+  font-weight: 800;
+  font-stretch: 125%;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+}
+.lede { max-width: 34ch; font-size: 1.12rem; }
+.said {
+  margin-top: 14px;
+  color: var(--ash);
+  font: italic 400 1.3rem/1.4 "EB Garamond", Georgia, serif;
+}
+.links { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-top: 30px; }
+.links a {
+  display: inline-block;
+  padding-block: 8px;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+.links a:hover { text-decoration-color: var(--electron); }
+
+.work { position: relative; padding-bottom: 40px; }
+.work ol { position: relative; border-left: 1px solid var(--rule); }
+.work a { display: block; padding: 20px 0 20px 26px; text-decoration: none; }
+.work .row { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; }
+h2 {
+  color: var(--ink);
+  font-size: 1.62rem;
+  font-weight: 680;
+  font-stretch: 92%;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+.lang { color: var(--ash); font-size: 0.9rem; white-space: nowrap; }
+.work p { max-width: 62ch; margin-top: 6px; color: var(--ash); }
+.work a:hover p, .work a:focus-visible p { color: var(--text); }
+
+.electron {
+  position: absolute;
+  top: 0;
+  left: -5.5px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--electron);
+  box-shadow: 0 0 0 5px var(--ground);
+  transform: translateY(var(--y, 29px));
+}
+@media (prefers-reduced-motion: no-preference) {
+  .electron.live { transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1); }
+}
+
+/* Wide windows: who on the left and still, the projects on the right, one screen in all */
+@media (min-width: 960px) {
+  .page { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(40px, 6vw, 120px); }
+  .who { position: sticky; top: 0; height: 100svh; min-height: 560px; display: flex; flex-direction: column; padding-block: 48px; }
+  .who h1 { margin-top: auto; }
+  .lede { font-size: clamp(1.1rem, 0.9rem + 0.35vw, 1.4rem); }
+  .work { min-height: 100svh; padding-block: 28px; display: grid; }
+  .work ol { display: grid; grid-auto-rows: 1fr; }
+  .work a { height: 100%; display: flex; flex-direction: column; justify-content: center; padding: 12px 0 12px 40px; }
+  h2 { font-size: clamp(1.6rem, 1.1rem + 0.95vw, 2.6rem); }
+  .work p { font-size: clamp(1rem, 0.72rem + 0.32vw, 1.3rem); }
+  .lang { font-size: clamp(0.9rem, 0.66rem + 0.26vw, 1.1rem); }
+}
+
+.lost { min-height: 100svh; display: flex; gap: 0; flex-direction: column; justify-content: center; align-items: flex-start; }
+.lost h1 { font-size: clamp(5rem, 16vw, 11rem); }
+.lost .links { margin-top: 22px; }
