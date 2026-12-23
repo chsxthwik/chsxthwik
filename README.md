@@ -12,13 +12,7 @@ Cyber polymath working in offensive and defensive security, OSINT and threat res
 
 <a href="https://sxthwik.xyz" title="Website"><img src="https://raw.githubusercontent.com/chsxthwik/chsxthwik/main/assets/badge-web.svg" height="28" alt="Website: sxthwik.xyz"/></a>
 &nbsp;
-<a href="https://x.com/chsxthwik" title="X / Twitter"><img src="https://raw.githubusercontent.com/chsxthwik/chsxthwik/main/assets/badge-x.svg" height="28" alt="X: @chsxthwik"/></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/sxthwik" title="LinkedIn"><img src="https://raw.githubusercontent.com/chsxthwik/chsxthwik/main/assets/badge-linkedin.svg" height="28" alt="LinkedIn: in/sxthwik"/></a>
-&nbsp;
-<a href="https://github.com/chsxthwik" title="GitHub"><img src="https://raw.githubusercontent.com/chsxthwik/chsxthwik/main/assets/badge-github.svg" height="28" alt="GitHub: @chsxthwik"/></a>
-&nbsp;
-<a href="mailto:spoofymaximus@gmail.com" title="Email"><img src="https://raw.githubusercontent.com/chsxthwik/chsxthwik/main/assets/badge-email.svg" height="28" alt="Email: spoofymaximus@gmail.com"/></a>
+<a href="https://linktr.ee/chsxthwik" title="Linktree"><img src="https://raw.githubusercontent.com/chsxthwik/chsxthwik/main/assets/badge-linktree.svg" height="28" alt="Linktree: chsxthwik"/></a>
 
 <img src="https://raw.githubusercontent.com/chsxthwik/chsxthwik/main/assets/live.svg" alt="online"/>
 
