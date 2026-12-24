@@ -10,7 +10,7 @@ Cyber polymath and founder of COM-X, working in offensive and defensive security
 
 <br>
 
-<a href="https://syntek-site.vercel.app"><img src="assets/syntek.webp" width="274" alt="SYNTEK: bug bounty research and reporting"></a>&nbsp; <a href="https://orbix-agent.vercel.app"><img src="assets/orbix.webp" width="274" alt="ORBIX: native coding agent for Windows, coming soon"></a>&nbsp; <a href="https://github.com/chsxthwik/TERATRON"><img src="assets/teratron.webp" width="274" alt="TERATRON: terminals and coding agents in one window"></a>
+<a href="https://syntek-site.vercel.app"><img src="assets/syntek.webp" width="274" alt="SYNTEK: bug bounty research and reporting"></a>&nbsp; <a href="https://orbix-agent.vercel.app"><img src="assets/orbix.webp" width="274" alt="ORBIX: native coding agent for Windows, coming soon"></a>&nbsp; <a href="https://github.com/chsxthwik/TERATRON"><img src="assets/teratron-window.webp" width="274" alt="TERATRON: terminals and coding agents in one window"></a>
 
 <a href="https://sxthwik.xyz"><img src="assets/website.webp" width="415" alt="Website: sxthwik.xyz"></a>&nbsp; <a href="https://linktr.ee/chsxthwik"><img src="assets/linktree.webp" width="415" alt="Linktree: chsxthwik"></a>
 
