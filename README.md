@@ -4,6 +4,8 @@
 
 <br>
 
+<b>The joy is in the thrill of the hunt.</b>
+
 Cyber polymath and founder of COM-X, working in offensive and defensive security, OSINT, threat research and AI.
 
 <br>
