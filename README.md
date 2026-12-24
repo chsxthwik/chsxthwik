@@ -4,8 +4,7 @@
 
 <br>
 
-I hunt for security bugs on authorised targets and write up what I find.<br>
-I also founded COM-X Innovations, where I build these three.
+Cyber polymath and founder of COM-X, working in offensive and defensive security, OSINT, threat research and AI.
 
 <br>
 
