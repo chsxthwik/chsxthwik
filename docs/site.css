@@ -59,8 +59,7 @@ a { color: inherit; }
 ::selection { background: var(--ink); color: var(--ground); }
 :focus-visible { outline: 2px solid var(--electron); outline-offset: 6px; border-radius: 2px; }
 
-.mark { display: block; width: 64px; height: auto; fill: var(--ink); }
-.mark circle { fill: var(--electron); }
+.mark { display: block; width: 64px; height: auto; }
 
 .page { padding-inline: var(--pad); }
 
