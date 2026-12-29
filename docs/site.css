@@ -9,13 +9,6 @@
   font-display: swap;
   src: url(fonts/mona-sans-latin.woff2) format("woff2");
 }
-@font-face {
-  font-family: "EB Garamond";
-  font-style: italic;
-  font-weight: 400 800;
-  font-display: swap;
-  src: url(fonts/eb-garamond-latin-wght-italic.woff2) format("woff2");
-}
 
 :root {
   --ground: #000;
@@ -75,11 +68,6 @@ h1 {
   letter-spacing: -0.02em;
 }
 .lede { max-width: 34ch; font-size: 1.12rem; }
-.said {
-  margin-top: 14px;
-  color: var(--ash);
-  font: italic 400 1.3rem/1.4 "EB Garamond", Georgia, serif;
-}
 .links { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-top: 30px; }
 .links a {
   display: inline-block;
