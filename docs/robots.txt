@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://chsxthwik.github.io/chsxthwik/sitemap.xml
+Sitemap: https://qxntmx.github.io/qxntmx/sitemap.xml
